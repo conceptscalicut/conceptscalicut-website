@@ -75,7 +75,7 @@ if EVENT in ('schedule', 'workflow_dispatch'):
     if new or waiting or force:
         git('commit', '--allow-empty', '-m', f'Publish {TODAY} [publish]')
         git('push')
-        print('Pushed a [publish] commit: Netlify will deploy the site.')
+        print('Pushed a [publish] commit: Cloudflare will deploy the site.')
         # tell Bing & co. about the changes once the deploy is live (runs in the background of this job)
         head = git('rev-parse', 'HEAD').stdout.strip()
         _ix = subprocess.Popen([sys.executable, 'scripts/indexnow.py', last or '', head] + [p['slug'] for p in new])
@@ -99,7 +99,7 @@ else:
         url = f'{BASE}/journal/{p["slug"]}'
         for attempt in range(40):
             try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers={'Cache-Control': 'no-cache'}), timeout=20) as r:
+                with urllib.request.urlopen(urllib.request.Request(url, headers={'Cache-Control': 'no-cache', 'User-Agent': 'concepts-publisher'}), timeout=20) as r:
                     if r.status == 200:
                         break
             except Exception:
