@@ -486,6 +486,16 @@ open(os.path.join(DIST, '_redirects'), 'w').write('''# The bare domain -> www re
 /reviews     /#reviews  301
 /review      https://search.google.com/local/writereview?placeid=ChIJpfdfdWhZpjsRFLl5CqPjCvU  302
 /whatsapp    https://wa.me/919544355406  302
+# Addresses from the old website that Google still remembers
+/about-us             /#about  301
+/services             /#services  301
+/lighting-solutions   /products#lighting-solutions  301
+/calligraphy-wall-arts  /product/calligraphy--wall-art-calligraphy  301
+/ripple-curtains      /product/curtains--fabric-curtains  301
+/led-mirrors          /product/mirrors--led-mirrors  301
+/freestanding-mirrors /product/mirrors--pedestal-mirrors  301
+/premium-floorings    /product/flooring--premium-vinyl-flooring  301
+/decor-mirrors        /product/mirrors--decor-mirrors  301
 ''')
 
 # Clean URLs: Cloudflare Pages serves /products.html at /products (and redirects .html there),
