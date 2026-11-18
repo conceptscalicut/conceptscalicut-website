@@ -7,7 +7,7 @@ export async function onRequestGet({ request, env }) {
   if (code && state && cookie && cookie[1] === state) {
     const r = await fetch('https://github.com/login/oauth/access_token', {
       method: 'POST', headers: { accept: 'application/json', 'content-type': 'application/json', 'user-agent': 'concepts-cms' },
-      body: JSON.stringify({ client_id: env.GITHUB_CLIENT_ID, client_secret: env.GITHUB_CLIENT_SECRET, code }),
+      body: JSON.stringify({ client_id: (env.GITHUB_CLIENT_ID || '').trim(), client_secret: (env.GITHUB_CLIENT_SECRET || '').trim(), code }),
     }).then(r => r.json()).catch(() => ({}));
     if (r.access_token) { status = 'success'; content = { token: r.access_token, provider: 'github' }; }
   }

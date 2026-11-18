@@ -7,11 +7,12 @@ export async function onRequestPost({ request, env }) {
   const email = String(form.get('email') || '').trim().slice(0, 200);
   const source = String(form.get('source') || 'website').slice(0, 100);
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return new Response('Please enter a valid email address.', { status: 400 });
-  if (env.BREVO_API_KEY) {
+  const brevoKey = (env.BREVO_API_KEY || '').trim();
+  if (brevoKey) {
     const esc = s => s.replace(/[<>&"]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;' }[c]));
     await fetch('https://api.brevo.com/v3/smtp/email', {
       method: 'POST',
-      headers: { 'api-key': env.BREVO_API_KEY, 'content-type': 'application/json', accept: 'application/json' },
+      headers: { 'api-key': brevoKey, 'content-type': 'application/json', accept: 'application/json' },
       body: JSON.stringify({
         sender: { name: 'Concepts Website', email: 'info@conceptscalicut.com' },
         to: [{ email: env.NOTIFY_EMAIL || 'info@conceptscalicut.com' }],
