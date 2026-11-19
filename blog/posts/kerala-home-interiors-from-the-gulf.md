@@ -1,21 +1,21 @@
 ---
-title: Doing Your Kerala Home Interiors from the Gulf
+title: Being away and Doing Your Kerala Home Interiors peacefully
 date: 2026-11-23
-draft: true
+draft: false
 publish_now: false
 category: NRI clients, home interiors, planning
 image: /img/balcony-suite.jpg
 image_position: ""
-summary: You are in Dubai, Doha or Riyadh. The house is in Calicut. Here is how we
-  run an interior project when the owner can only visit once a year.
-description: How NRI and Gulf-based families plan, approve and track home interiors
-  in Kozhikode from abroad with Concepts, from the first WhatsApp call to handover.
+summary: You may be living and working anywhere in the world, here is how we run
+  an interior project in Kerala without feeling your absence.
+description: How NRI and Gulf-based families plan, approve and track home
+  interiors in Kerala from abroad with Conceptscalicut, from the first WhatsApp
+  message to handover.
 video: ""
 related_service: nri-home-interiors-kerala
 card_title: Home Interiors While You Work Abroad
 read_time: 5
 ---
-
 Most of the NRI clients who call us start the conversation the same way. "The house is almost ready, I get leave only in April, and I don't want to come back and find something I never agreed to."
 
 That worry is fair. Many of us in the management team at Concepts worked in the GCC for years before coming home to Calicut. We know what it is like to follow a project from another country: the late-night calls after duty, the photos that never show the corner you actually wanted to see, and the uneasy feeling that decisions are being made without you.
@@ -24,21 +24,21 @@ So we built our way of working around that problem. This is what it looks like i
 
 ## It starts with a proper conversation, not a quotation
 
-The first step is a one-to-one call at a time that suits you. Friday afternoon in Dubai, late evening in Jeddah, it doesn't matter. Send us the plan of the house, a few photos of the site and anything you have saved on Instagram or Pinterest. Tell us who will live in the house, what your family's routine is like and roughly what you want to spend.
+The first step is a one-to-one call at a time that suits you. Friday afternoon in Dubai, late evening in Jeddah, or a weekend morning in the UK or US, it doesn't matter. Send us the plan of the house, a few photos of the site and anything you have saved on Instagram or Pinterest. Tell us who will live in the house, what your family's routine is like and roughly what you want to spend.
 
 We will be honest at this stage. If the budget won't cover everything on the list, we will say so, and help you decide what matters most. We would rather lose a project than promise something we can't deliver.
 
 ## Someone from your family can be your eyes on the ground
 
-Most NRI clients have a parent, brother or cousin in Kerala. Once we have spoken to you, we meet them at the site. Within Calicut city, that site visit is free. Your family can also walk into our showroom, about 500 metres from Kozhikode railway station, and touch the actual wallpapers, louvers, flooring and mirrors before anything is ordered.
+Most NRI clients have a parent, brother or relatives in Kerala. Once we have spoken to you, we meet them at the site. Within Calicut city, that site visit is free. Your family can also walk into our showroom, about 500 metres from Kozhikode railway station, and touch and feel the actual materials wallpapers, louvers, flooring and mirrors before anything is ordered.
 
 Some clients have no one nearby, and that is fine too. One of our clients finished the whole process, wallpaper selection included, over the phone. You can read what they wrote in our Google reviews.
 
 ## You approve every room in 3D, with a quotation you can read line by line
 
-Before any work starts, you see each room in 3D, from the angles you ask for. With it comes an itemised quotation that lists the materials, the finishes and the cost of each item. No single lump-sum figure, and nothing hidden for later.
+Before any work starts, you see each room in 3D, from the angles you ask for. With it comes an estimate that lists the materials, the finishes. We mutually will make everything clear leaving no grey line and nothing hidden for later. we specify the materials to ensure the deliverables what a client pay for from their hard earned.
 
-If you want to change the wardrobe shutter colour or move the TV unit, we change it in the drawing first. It is far cheaper to argue with a 3D image than with a finished cabinet.
+If you change you designs and finishes after initial confirmations, it is still possible without financial loss, as long as the work has not started. Again, changes are possible at any time. Only thing is time frame and budget variations to be agreed. 
 
 ## The work happens where your family can see it
 
@@ -56,6 +56,6 @@ The best part for most of our NRI clients is landing in Calicut and walking into
 
 ## Where to begin
 
-If you are planning interiors for a new house, a flat or your family home in Kozhikode, send us a message on WhatsApp with your house plan and the month you are next coming home. We will set up a call and take it from there.
+If you are planning interiors for a new house, a flat or your family home in Kerala, send us a message on WhatsApp with your house plan and the month you are next coming home. We will set up a call and take it from there.
 
 Your home should be ready for you, not waiting for you.
