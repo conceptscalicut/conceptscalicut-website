@@ -1,14 +1,14 @@
 ---
 title: Renovating the Family Home in Calicut While You Live Abroad
 date: 2026-11-30
-draft: true
+draft: false
 publish_now: false
 category: NRI clients, renovation, home interiors
 image: /img/living-dining.jpg
 image_position: ""
 summary: Your parents still live in the old house. You want to make it easier and
   more comfortable for them, without turning their life upside down.
-description: Planning to renovate your parents' home in Kozhikode from the Gulf or
+description: Planning to renovate your parents' home in Kerala from the Gulf or
   abroad? How Concepts plans the work around the family living there, room by room.
 video: ""
 related_service: nri-home-interiors-kerala
@@ -16,7 +16,7 @@ card_title: Renovating Your Parents' Home from Abroad
 read_time: 5
 ---
 
-There is a particular kind of phone call we get from the Gulf, usually in the evening. "My parents are still in the old house. The kitchen is dark, the bathroom floor is slippery, and Amma won't let anyone touch anything while I'm away. Can you help?"
+There is a particular kind of phone call we get from the Gulf, the UK or the US, usually in the evening. "My parents are still in the old house. The kitchen is dark, the bathroom floor is slippery, and Amma won't let anyone touch anything while I'm away. Can you help?"
 
 Renovating a home that people still live in is very different from finishing a new villa. The house has memories in it. Your parents have their routine. And you are sitting thousands of kilometres away, trying to make good decisions on their behalf. Here is how we approach it.
 
@@ -36,7 +36,7 @@ You don't always need to rebuild the whole house. In many family homes, the most
 - good lighting in the passages and near the stairs
 - curtains or blinds that are easy to open and keep the rooms cool
 
-We will show you the options in 3D with an itemised quotation, so you can see exactly what each change costs and decide what to do now and what can wait.
+We will show you the options in 3D with a detailed estimate, so you can see exactly what each change costs and decide what to do now and what can wait.
 
 ## Planning the work around your parents
 
