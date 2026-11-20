@@ -29,7 +29,7 @@ def yt_id(u):
     return m.group(1) if m else None
 
 
-ORG = {"@id": BUSINESS_ID, "@type": "Organization", "name": "Concepts Interiors & Home Decor",
+ORG = {"@id": BUSINESS_ID, "@type": "Organization", "name": "Concepts Enterprises",
        "logo": {"@type": "ImageObject", "url": BASE + "/img/logo-mark-gold.png"}}
 
 for p in POSTS:
@@ -65,7 +65,7 @@ for p in POSTS:
         {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p['title'], "description": p['desc'],
          "image": BASE + '/' + p['img'], "datePublished": p["date"], "dateModified": p["date"], "inLanguage": "en",
          "mainEntityOfPage": BASE + path,
-         "author": {"@type": "Organization", "name": "Concepts Interiors & Home Decor", "url": BASE + "/"}, "publisher": ORG},
+         "author": {"@type": "Organization", "name": "Concepts Enterprises", "url": BASE + "/"}, "publisher": ORG},
         crumb_schema([("Home", BASE + "/"), ("Blog", BASE + "/journal/"), (p['title'], BASE + path)]),
     ] + vid_schema
     open(os.path.join(DIST, 'journal', p['slug'] + '.html'), 'w', encoding='utf8').write(

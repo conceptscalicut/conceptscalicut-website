@@ -68,8 +68,8 @@ business = {
   "@context":"https://schema.org",
   "@type":["HomeAndConstructionBusiness","HomeGoodsStore"],
   "@id":BUSINESS_ID,
-  "name":"Concepts Interiors & Home Decor",
-  "alternateName":["Concepts Enterprises","Concepts Calicut","Conceptscalicut"],
+  "name":"Concepts Enterprises",
+  "alternateName":["conceptscalicut","Concepts Calicut"],
   "description":"Interior design, build and home decor company in Kozhikode (Calicut), Kerala, focused on the Malabar region and central Kerala. Residential, commercial, healthcare and hospitality interiors, modular kitchens, wardrobes, bathrooms, vertical gardens and 3D design, plus a showroom 500 m from Kozhikode railway station for interior and decor products: wallpapers, wall panels, louvers, curtains, flooring, mirrors, curios, calligraphy, plants and frames.",
   "url":BASE + "/",
   "logo":BASE + "/img/logo-mark-gold.png",
@@ -89,7 +89,7 @@ business = {
   "contactPoint":[{"@type":"ContactPoint","telephone":"+91-95443-55406","contactType":"customer service","availableLanguage":["English","Malayalam"]}],
   "makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":s['h1'],"url":f"{BASE}/services/{s['slug']}.html"}} for s in SERVICES]
 }
-website = {"@context":"https://schema.org","@type":"WebSite","@id":BASE+"/#website","url":BASE+"/","name":"Concepts Interiors & Home Decor","inLanguage":["en","ml"],"publisher":{"@id":BUSINESS_ID}}
+website = {"@context":"https://schema.org","@type":"WebSite","@id":BASE+"/#website","url":BASE+"/","name":"Concepts Enterprises","inLanguage":["en","ml"],"publisher":{"@id":BUSINESS_ID}}
 def ld(obj): return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + '</script>'
 
 # ---------- prerender dynamic homepage sections (so crawlers and AI tools see real content) ----------
@@ -159,7 +159,7 @@ def head_common(title, desc, path, image=BASE + '/img/transformation-poster.jpg'
 <meta name="theme-color" content="#0D0C0A">
 <meta name="format-detection" content="telephone=yes">
 <meta name="geo.region" content="IN-KL"><meta name="geo.placename" content="Kozhikode"><meta name="geo.position" content="11.242428;75.7844475"><meta name="ICBM" content="11.242428, 75.7844475">
-<meta property="og:site_name" content="Concepts Interiors &amp; Home Decor">
+<meta property="og:site_name" content="Concepts Enterprises">
 <meta property="og:type" content="{og_type}">
 <link rel="alternate" type="application/rss+xml" title="Concepts Blog" href="{BASE}/feed.xml">
 <meta property="og:title" content="{esc(title)}">
@@ -185,9 +185,9 @@ for m in re.finditer(r'<summary data-t="\w+">(.*?)</summary><p data-t="\w+">(.*?
     FAQ_SCHEMA['mainEntity'].append({"@type":"Question","name":html.unescape(m.group(1)),"acceptedAnswer":{"@type":"Answer","text":html.unescape(m.group(2))}})
 
 HOME = {
- 'en': dict(path='/', title='Interior Designers in Kozhikode (Calicut) | Concepts Interiors & Home Decor',
+ 'en': dict(path='/', title='Interior Designers in Kozhikode (Calicut) | Concepts Enterprises',
             desc='Interior designers in Calicut (Kozhikode) for homes, offices, clinics and hotels, with a home decor showroom near the railway station. Rated 4.9 on Google.'),
- 'ml': dict(path='/ml.html', title='കോഴിക്കോട്ടെ ഇന്റീരിയർ ഡിസൈനർമാർ | Concepts Interiors & Home Decor',
+ 'ml': dict(path='/ml.html', title='കോഴിക്കോട്ടെ ഇന്റീരിയർ ഡിസൈനർമാർ | Concepts Enterprises',
             desc='കോഴിക്കോട്ടെ റെസിഡൻഷ്യൽ, കൊമേഴ്സ്യൽ, ഹോസ്പിറ്റാലിറ്റി ഇടങ്ങൾക്കായി ഇന്റീരിയർ ഡിസൈൻ. മോഡുലാർ കിച്ചൻ, വാൾപേപ്പർ, LED മിറർ, LVT ഫ്ലോറിംഗ്. നഗരപരിധിയിൽ സൗജന്യ സൈറ്റ് വിസിറ്റ്. Google-ൽ 4.9 റേറ്റിംഗ്.'),
 }
 ALTS = [('en','/'),('ml','/ml.html'),('x-default','/')]
@@ -268,7 +268,7 @@ document.addEventListener('click', e => { const a = e.target.closest('a'); if (!
 SVG = src[src.index('<svg width="0"'):src.index('</svg>', src.index('<symbol id="i-g"')) + 6]
 def header(prefix):
     return f'''<header class="top solid" id="top"><div class="wrap">
-  <a class="brand" href="{prefix}" aria-label="Concepts home"><img src="{prefix}img/logo-mark-gold.png" alt="" width="68" height="43"><span><b>CONCEPTS</b><small>Interiors &amp; Home Decor</small></span></a>
+  <a class="brand" href="{prefix}" aria-label="Concepts home"><img src="{prefix}img/logo-mark-gold.png" alt="" width="68" height="43"><span><b>CONCEPTS</b><small>Enterprises</small></span></a>
   <nav class="nav" id="nav" aria-label="Main"><a href="{prefix}#about">About</a><a href="{prefix}#services">Services</a><div class="dd"><a href="{prefix}products.html">Products</a><div class="dd-menu"><a href="{prefix}products.html#interior">Interior products</a><a href="{prefix}products.html#decor">Decor products</a><a href="{prefix}products.html#lighting-solutions">Lighting solutions</a></div></div><a href="{prefix}#projects">Projects</a><a href="{prefix}#reviews">Reviews</a><a href="{prefix}journal/">Blog</a><a href="{prefix}#contact">Contact</a></nav>
   <a class="lang" href="{prefix}ml.html" lang="ml" style="text-decoration:none">മലയാളം</a>
   <a class="btn btn-gold btn-sm wa" data-msg="Hi Concepts, I'd like to talk about an interior project." href="https://wa.me/{C['whatsapp']}"><svg><use href="#i-wa"/></svg><span>WhatsApp</span></a>
@@ -277,7 +277,7 @@ def header(prefix):
 def footer(prefix):
     svc = ''.join(f'<li><a href="{prefix}services/{s["slug"]}.html">{esc(s["nav"])}</a></li>' for s in SERVICES)
     return f'''<footer class="site"><div class="wrap">
-  <div><a class="brand" href="{prefix}"><img src="{prefix}img/logo-mark-gold.png" alt="" width="68" height="43"><span><b>CONCEPTS</b><small>Interiors &amp; Home Decor</small></span></a>
+  <div><a class="brand" href="{prefix}"><img src="{prefix}img/logo-mark-gold.png" alt="" width="68" height="43"><span><b>CONCEPTS</b><small>Enterprises</small></span></a>
   <p style="margin-top:16px;max-width:44ch">Concepts Enterprises. Interior design studio and home decor showroom in the heart of Calicut, 500 m from the railway station: St Patrick Church Building, Francis Road, near Kozhikode Railway Station, Kozhikode, Kerala 673002.</p></div>
   <div><h4>Services</h4><ul>{svc}</ul></div>
   <div><h4>Explore</h4><ul><li><a href="{prefix}#about">About us</a></li><li><a href="{prefix}products.html">Products</a></li><li><a href="{prefix}#projects">Projects</a></li><li><a href="{prefix}#reviews">Reviews</a></li><li><a href="{prefix}#faq">FAQ</a></li><li><a href="{prefix}journal/">Blog</a></li></ul></div>
@@ -350,7 +350,7 @@ for s in SERVICES:
 <section class="block"><div class="wrap"><p class="eyebrow">Questions</p><h2 style="margin-bottom:24px">Frequently asked questions</h2><div class="qas">{faqs}</div></div></section>
 <section class="block tone"><div class="wrap"><p class="eyebrow">More services</p><div class="links" style="margin-top:16px">{others}</div></div></section>'''
     schema = [
-      {"@context":"https://schema.org","@type":"Service","name":s['h1'],"serviceType":s['service_type'],"description":s['desc'],"url":BASE+path,"image":BASE+'/'+s['hero'],"provider":{"@id":BUSINESS_ID,"@type":"HomeAndConstructionBusiness","name":"Concepts Interiors & Home Decor"},"areaServed":[{"@type":"City","name":"Kozhikode"},{"@type":"State","name":"Kerala"}]},
+      {"@context":"https://schema.org","@type":"Service","name":s['h1'],"serviceType":s['service_type'],"description":s['desc'],"url":BASE+path,"image":BASE+'/'+s['hero'],"provider":{"@id":BUSINESS_ID,"@type":"HomeAndConstructionBusiness","name":"Concepts Enterprises"},"areaServed":[{"@type":"City","name":"Kozhikode"},{"@type":"State","name":"Kerala"}]},
       {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q, a in s['faqs']]},
       crumb_schema([("Home",BASE+"/"),("Services",BASE+"/#services"),(s['nav'],BASE+path)]),
     ]
@@ -366,7 +366,7 @@ exec(open(os.path.join(HERE, 'blog_section.py'), encoding='utf8').read())
 body404 = '''<section class="phero" style="padding-bottom:120px"><div class="wrap"><p class="eyebrow">Page not found</p><h1>This page has moved</h1>
 <p class="lede">The page you were looking for isn't here. Start from our home page or message us on WhatsApp.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:26px"><a class="btn btn-gold" href="/">Go to home page</a><a class="btn btn-ghost wa" href="https://wa.me/919544355406">WhatsApp us</a></div></div></section>'''
-doc404 = page('/404.html', 'Page not found | Concepts', 'Page not found.', body404, [], 'img/transformation-poster.jpg', '404', prefix='/')
+doc404 = page('/404.html', 'Page not found | Concepts Enterprises', 'Page not found.', body404, [], 'img/transformation-poster.jpg', '404', prefix='/')
 doc404 = doc404.replace('content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"', 'content="noindex"')
 open(os.path.join(DIST, '404.html'), 'w', encoding='utf8').write(doc404)
 
@@ -387,7 +387,7 @@ from email.utils import format_datetime
 def _rfc(d): return format_datetime(datetime.datetime.fromisoformat(d + 'T09:00:00+05:30'))
 items = ''.join(f"""<item><title>{esc(m['title'])}</title><link>{BASE}/journal/{m['slug']}.html</link><guid isPermaLink="true">{BASE}/journal/{m['slug']}.html</guid><pubDate>{_rfc(m['date'])}</pubDate><description>{esc(m['desc'])}</description><enclosure url="{BASE}/{m['img']}" type="image/jpeg" length="0"/></item>""" for m in POSTS[:20])
 open(os.path.join(DIST, 'feed.xml'), 'w', encoding='utf8').write(f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Concepts Blog: Interiors and Decor Ideas from Kozhikode</title><link>{BASE}/journal/</link><atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/><description>Practical interior design and home decor advice from Concepts Interiors &amp; Home Decor, Kozhikode.</description><language>en-in</language>{items}</channel></rss>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Concepts Blog: Interiors and Decor Ideas from Kozhikode</title><link>{BASE}/journal/</link><atom:link href="{BASE}/feed.xml" rel="self" type="application/rss+xml"/><description>Practical interior design and home decor advice from Concepts Enterprises, Kozhikode.</description><language>en-in</language>{items}</channel></rss>
 """)
 
 open(os.path.join(DIST, 'sitemap.xml'), 'w', encoding='utf8').write('\n'.join(sm) + '\n')
@@ -395,7 +395,7 @@ open(os.path.join(DIST, 'sitemap.xml'), 'w', encoding='utf8').write('\n'.join(sm
 # IndexNow key file and build marker (scripts/indexnow.py waits for build.txt to match the deployed commit)
 open(os.path.join(DIST, '7bdecd1a366e85c8cc48ab1761b452b8.txt'), 'w').write('7bdecd1a366e85c8cc48ab1761b452b8')
 open(os.path.join(DIST, 'build.txt'), 'w').write(os.environ.get('CF_PAGES_COMMIT_SHA') or os.environ.get('COMMIT_REF', 'local'))
-open(os.path.join(DIST, 'robots.txt'), 'w').write(f'''# Concepts Interiors & Home Decor, Kozhikode
+open(os.path.join(DIST, 'robots.txt'), 'w').write(f'''# Concepts Enterprises, Kozhikode
 # All search engines and AI assistants are welcome to read this site.
 User-agent: *
 Allow: /
@@ -430,7 +430,7 @@ Sitemap: {BASE}/sitemap.xml
 svc_lines = '\n'.join(f"- [{s['h1']}]({BASE}/services/{s['slug']}.html): {s['lead']}" for s in SERVICES)
 prod_lines = '\n'.join('- ' + c['name'] + ': ' + '; '.join(g['name'] + ' (' + ', '.join(g['items']) + ')' for g in c['groups']) for c in site['catalog'])
 art_lines = '\n'.join(f"- [{m['title']}]({BASE}/journal/{m['slug']}.html): {m['desc']}" for m in POSTS)
-open(os.path.join(DIST, 'llms.txt'), 'w', encoding='utf8').write(f'''# Concepts Interiors & Home Decor (Concepts Enterprises)
+open(os.path.join(DIST, 'llms.txt'), 'w', encoding='utf8').write(f'''# Concepts Enterprises (conceptscalicut)
 
 > Interior design, build and home decor company in Kozhikode (Calicut), Kerala, India. Started in 2020 as a decor accessories store; now designs and builds residential and commercial interiors and runs a home decor showroom. Rated {G['rating']} on Google from {G['count']} reviews.
 
@@ -464,7 +464,7 @@ open(os.path.join(DIST, 'llms.txt'), 'w', encoding='utf8').write(f'''# Concepts 
 {art_lines}
 ''')
 
-open(os.path.join(DIST, 'site.webmanifest'), 'w').write(json.dumps({"name":"Concepts Interiors & Home Decor","short_name":"Concepts","start_url":"/","display":"standalone","background_color":"#0D0C0A","theme_color":"#0D0C0A","icons":[{"src":"/img/favicon.png","sizes":"96x96","type":"image/png"}]}, indent=1))
+open(os.path.join(DIST, 'site.webmanifest'), 'w').write(json.dumps({"name":"Concepts Enterprises","short_name":"Concepts","start_url":"/","display":"standalone","background_color":"#0D0C0A","theme_color":"#0D0C0A","icons":[{"src":"/img/favicon.png","sizes":"96x96","type":"image/png"}]}, indent=1))
 
 open(os.path.join(DIST, '_headers'), 'w').write('''/*
   X-Content-Type-Options: nosniff

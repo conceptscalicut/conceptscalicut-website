@@ -76,7 +76,7 @@ prod_body = ('<section class="phero"><div class="wrap">' + crumbs([("Home", "./"
 all_groups = [g for c in site['catalog'] for g in c['groups']]
 item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": "Interior and decor products at Concepts, Kozhikode",
              "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": g['name'], "url": f"{BASE}/products.html#{g['id']}"} for n, g in enumerate(all_groups)]}
-prod_doc = page('/products.html', 'Wallpapers, Curtains, Blinds, Mirrors & Home Decor in Calicut | Concepts',
+prod_doc = page('/products.html', 'Wallpapers, Curtains, Blinds, Mirrors & Home Decor in Calicut | Concepts Enterprises',
     'Home decor shop in Calicut: wallpapers, wall panels, false ceilings, curtains, blinds, flooring, LED mirrors, lighting, furniture and decor. Near the railway station.',
     prod_body, [item_list, crumb_schema([("Home", BASE + "/"), ("Products", BASE + "/products.html")])], site['catalog'][0]['cover'], 'products', prefix='')
 open(os.path.join(DIST, 'products.html'), 'w', encoding='utf8').write(prod_doc)
@@ -116,7 +116,7 @@ for c in site['catalog']:
                     f'<p style="margin-top:22px"><a class="link" href="../products.html#{g["id"]}">See all {esc(g["name"].lower())}</a></p></div>'
                     + aside('Hi Concepts, I am interested in ' + pr['name'] + '.') + '</div></section>')
             product = {"@context": "https://schema.org", "@type": "Product", "name": pr['name'], "description": pr.get('text', '') or g.get('text', ''),
-                       "url": BASE + path, "category": f"{c['name']} > {g['name']}", "brand": {"@type": "Brand", "name": "Concepts"},
+                       "url": BASE + path, "category": f"{c['name']} > {g['name']}", "brand": {"@type": "Brand", "name": "Concepts Enterprises"},
                        "seller": {"@id": BUSINESS_ID}}
             if gal: product["image"] = [BASE + '/' + s for s in gal[:6]]
             if pr.get('price'):
@@ -125,7 +125,7 @@ for c in site['catalog']:
                                      "seller": {"@id": BUSINESS_ID}}
             schema = [product, crumb_schema([("Home", BASE + "/"), ("Products", BASE + "/products.html"), (pr['name'], BASE + path)])]
             desc = (pr.get('text', '') + ' ' + (price + '. ' if price else '') + 'At Concepts, Kozhikode, near the railway station.').strip()
-            doc = page(path, f'{pr["name"]} in Calicut (Kozhikode) | Concepts', desc[:300], body, schema, gal[0] if gal else c['cover'], 'products')
+            doc = page(path, f'{pr["name"]} in Calicut (Kozhikode) | Concepts Enterprises', desc[:300], body, schema, gal[0] if gal else c['cover'], 'products')
             open(os.path.join(DIST, 'product', pid + '.html'), 'w', encoding='utf8').write(doc)
             URLS.append((path, 0.6))
 

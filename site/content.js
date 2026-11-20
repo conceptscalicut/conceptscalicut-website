@@ -30,7 +30,7 @@ window.SITE = {
     googleProfile: "https://maps.google.com/?cid=17657175578454374676",
     reviewLink: "https://search.google.com/local/writereview?placeid=ChIJpfdfdWhZpjsRFLl5CqPjCvU",   // "Write a review" button
     directions: "https://www.google.com/maps/dir/?api=1&destination=11.242428,75.7844475",
-    mapEmbedQuery: "Concepts Interiors & Home Decor, Chalappuram, Kozhikode",
+    mapEmbedQuery: "Concepts Enterprises, Francis Road, Kozhikode",
     instagram: "https://www.instagram.com/conceptscalicut",
     facebook: "https://www.facebook.com/conceptscalicut",
     whatsappChannel: "https://whatsapp.com/channel/0029Vagc6QdAYlUFE0jaHE2u"   // WhatsApp Channel for updates

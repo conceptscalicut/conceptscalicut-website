@@ -4,7 +4,7 @@ SERVICES = [
 {
  'slug':'complete-home-interiors-kozhikode',
  'nav':'Home interiors',
- 'title':'Home Interior Designers in Kozhikode (Calicut) | Concepts',
+ 'title':'Home Interior Designers in Kozhikode (Calicut) | Concepts Enterprises',
  'desc':'Complete home interiors in Kozhikode: space planning, false ceilings, lighting, panelling, furniture and soft furnishings. Free site visit within Calicut city. 4.9★ on Google.',
  'eyebrow':'Home interiors · Kozhikode',
  'h1':'Complete home interiors in Kozhikode',
@@ -39,7 +39,7 @@ SERVICES = [
 {
  'slug':'modular-kitchens-wardrobes-kozhikode',
  'nav':'Modular kitchens & wardrobes',
- 'title':'Modular Kitchen & Wardrobe Makers in Kozhikode | Concepts',
+ 'title':'Modular Kitchen & Wardrobe Makers in Kozhikode | Concepts Enterprises',
  'desc':'Modular kitchens, wardrobes and TV units in Kozhikode, designed around how you cook and store, and built by our own carpenters at your site or in our workshop.',
  'eyebrow':'Kitchens · Wardrobes · Kozhikode',
  'h1':'Modular kitchens and wardrobes in Kozhikode',
@@ -70,7 +70,7 @@ SERVICES = [
 {
  'slug':'bathroom-interiors-kozhikode',
  'nav':'Bathrooms',
- 'title':'Bathroom Interiors, Shower Partitions & Vanities in Kozhikode | Concepts',
+ 'title':'Bathroom Interiors, Shower Partitions & Vanities in Kozhikode | Concepts Enterprises',
  'desc':'Bathroom interiors in Kozhikode: glass shower partitions, vanity counters, lit niches and LED mirrors. Free consultation and 3D design.',
  'eyebrow':'Bathrooms · Kozhikode',
  'h1':'Bathroom interiors and vanities in Kozhikode',
@@ -99,7 +99,7 @@ SERVICES = [
 {
  'slug':'commercial-interiors-kozhikode',
  'nav':'Commercial, healthcare & hospitality',
- 'title':'Commercial, Healthcare & Hospitality Interior Designers in Kozhikode | Concepts',
+ 'title':'Commercial, Healthcare & Hospitality Interior Designers in Kozhikode | Concepts Enterprises',
  'desc':'Commercial, healthcare and hospitality interiors in Kozhikode: offices, shops, salons, clinics, hospitals, hotels, restaurants and cafés. Design, build and fit-out by Concepts.',
  'eyebrow':'Offices · Retail · Healthcare · Hotels · Restaurants',
  'h1':'Commercial, healthcare and hospitality interiors',
@@ -128,7 +128,7 @@ SERVICES = [
 {
  'slug':'vertical-gardens-kozhikode',
  'nav':'Vertical gardens',
- 'title':'Vertical Gardens & Green Walls in Kozhikode | Concepts',
+ 'title':'Vertical Gardens & Green Walls in Kozhikode | Concepts Enterprises',
  'desc':'Artificial vertical gardens and green walls in Kozhikode for balconies, offices, courtyards and boundary walls. Biophilic interior design by Concepts.',
  'eyebrow':'Vertical gardens · Biophilic design',
  'h1':'Vertical gardens and green walls in Kozhikode',
@@ -156,7 +156,7 @@ SERVICES = [
 {
  'slug':'3d-design-elevation-kozhikode',
  'nav':'3D design & elevations',
- 'title':'3D Interior Design & House Elevation in Kozhikode | Concepts',
+ 'title':'3D Interior Design & House Elevation in Kozhikode | Concepts Enterprises',
  'desc':'Photo-realistic 3D interior designs and house elevations in Kozhikode, so you can fix colours, materials and lighting before work starts.',
  'eyebrow':'3D design · Elevations',
  'h1':'3D interior design and house elevations',
@@ -182,7 +182,7 @@ SERVICES = [
 {
  'slug':'home-decor-showroom-kozhikode',
  'nav':'Home decor showroom',
- 'title':'Home Decor Shop & Showroom in Calicut, near the Railway Station | Concepts',
+ 'title':'Home Decor Shop & Showroom in Calicut, near the Railway Station | Concepts Enterprises',
  'desc':'Home decor shop in Calicut, 500 m from the railway station: wallpapers, panels, false ceilings, curtains, blinds, flooring, mirrors, lighting and decor.',
  'eyebrow':'Showroom · 500 m from Kozhikode railway station',
  'h1':'Home decor showroom in Kozhikode',
@@ -229,7 +229,7 @@ SERVICES = [
 {
  'slug':'nri-home-interiors-kerala',
  'nav':'Interiors for NRIs',
- 'title':'Home Interiors in Kozhikode for NRIs & Gulf-Based Families | Concepts',
+ 'title':'Home Interiors in Kozhikode for NRIs & Gulf-Based Families | Concepts Enterprises',
  'desc':'Planning a home in Kozhikode while living in the Gulf or abroad? Concepts handles design, build and decor with WhatsApp updates and on-site work your family can visit.',
  'eyebrow':'For NRIs and families abroad',
  'h1':'Home interiors in Kerala while you live abroad',
