@@ -36,7 +36,7 @@ POSTS = sorted([p for p in ALL_POSTS if not p.get('draft') and p['date'] <= TODA
 
 def post_card(p, prefix=''):
     pos = f' style="object-position:{esc(p["image_position"])}"' if p.get('image_position') else ''
-    return (f'<a class="post" href="{prefix}journal/{p["slug"]}.html"><span class="ph"><img src="{prefix}{esc(p["img"])}" alt="" loading="lazy"{pos}></span>'
+    return (f'<a class="post" href="{prefix}journal/{p["slug"]}.html"><span class="ph"><img src="{prefix}{esc(p["img"])}" alt="{esc(p["title"])}" loading="lazy"{pos}></span>'
             f'<span class="meta">{esc(tc(p["category"]))} · {p["mins"]} min read</span>'
             f'<h3>{esc(tc(p["card_title"]))}</h3><p>{esc(p["summary"])}</p></a>')
 

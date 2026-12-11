@@ -111,7 +111,7 @@ def prerender(h, ml):
     f = site.get('featured')
     if f:
         hl = (f.get('highlights_ml') if ml else None) or f.get('highlights', [])
-        pics = f'<div class="pics{"" if f.get("img2") else " one"}"><img src="{esc(f["img"])}" alt="{esc(pick(f,"title",ml))}" loading="lazy">' + (f'<img src="{esc(f["img2"])}" alt="" loading="lazy">' if f.get('img2') else '') + '</div>'
+        pics = f'<div class="pics{"" if f.get("img2") else " one"}"><img src="{esc(f["img"])}" alt="{esc(pick(f,"title",ml))}" loading="lazy">' + (f'<img src="{esc(f["img2"])}" alt="{esc(pick(f,"title",ml))}, second view" loading="lazy">' if f.get('img2') else '') + '</div>'
         fill('featured', pics + f'<div class="info"><span class="badge">{esc(pick(f,"badge",ml))}</span><h3>{esc(pick(f,"title",ml))}</h3><p>{esc(pick(f,"text",ml))}</p><ul>' + ''.join(f'<li>{esc(h)}</li>' for h in hl) + f'</ul><div class="row"><a class="btn btn-gold btn-sm" href="https://wa.me/{C["whatsapp"]}" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>{"WhatsApp-ൽ അന്വേഷിക്കാം" if ml else "Enquire on WhatsApp"}</a><a class="btn btn-ghost btn-sm" href="products.html#{esc(f.get("group",""))}">{"മുഴുവൻ ശേഖരം കാണാം" if ml else "See the full range"}</a></div></div>')
     fill('collections', ''.join(f'<a class="coll" href="products.html#{esc(c["id"])}"><div class="ph"><img src="{esc(c["cover"])}" alt="{esc(pick(c,"name",ml))}" loading="lazy"></div><div class="body"><p class="eyebrow">{"കളക്ഷൻ" if ml else "Collection"}</p><h3>{esc(pick(c,"name",ml))}</h3><p>{esc(pick(c,"intro",ml))}</p><div class="groups">' + ''.join(f'<span>{esc(pick(g,"name",ml))}</span>' for g in c['groups']) + f'</div><span class="go">{"ഉൽപ്പന്നങ്ങൾ കാണാം" if ml else "View products"} →</span></div></a>' for c in site.get('catalog', [])))
     fill('rvTrack', ''.join(f'<article class="rv"><span class="stars" aria-label="{r["stars"]} / 5">{"★"*r["stars"]}</span><q>{esc(r["text"])}</q><footer><b>{esc(r["name"])}</b><span>{"Google റിവ്യൂ" if ml else "Google review"}</span></footer></article>' for r in site['reviews']))
@@ -497,6 +497,37 @@ open(os.path.join(DIST, '_redirects'), 'w').write('''# The bare domain -> www re
 /premium-floorings    /product/flooring--premium-vinyl-flooring  301
 /decor-mirrors        /product/mirrors--decor-mirrors  301
 ''')
+
+# WebP copies of every photo, served to browsers in place of the JPG/PNG (about a third of the size).
+# The originals stay for link previews (og:image) and the newsletter.
+from PIL import Image as _Im
+_webp = set()
+for _root, _dirs, _files in os.walk(os.path.join(DIST, 'img')):
+    for _f in _files:
+        if _f.lower().endswith(('.jpg', '.jpeg', '.png')) and 'favicon' not in _f:
+            _src = os.path.join(_root, _f); _dst = os.path.splitext(_src)[0] + '.webp'
+            try:
+                with _Im.open(_src) as _i:
+                    _i.save(_dst, 'WEBP', quality=80, method=4)
+                _webp.add(os.path.relpath(_src, DIST).replace(os.sep, '/'))
+            except Exception as _e:
+                print('webp skipped', _f, _e)
+_imgref = re.compile(r'(img/[\w./-]+?)\.(jpe?g|png)\b', re.I)
+def _to_webp(m):
+    return m.group(1) + '.webp' if (m.group(1) + '.' + m.group(2)) in _webp else m.group(0)
+_meta = re.compile(r'<meta\b[^>]*>|<link\b[^>]*rel="(?:icon|apple-touch-icon|manifest)"[^>]*>', re.I)
+for _root, _dirs, _files in os.walk(DIST):
+    if os.sep + 'admin' in _root: continue
+    for _f in _files:
+        if _f.endswith(('.html', '.js')):
+            _p = os.path.join(_root, _f); _s = open(_p, encoding='utf8').read()
+            _keep = {}
+            def _mask(m):
+                _keep[len(_keep)] = m.group(0); return f'\x00{len(_keep)-1}\x00'
+            _n = _meta.sub(_mask, _s) if _f.endswith('.html') else _s
+            _n = _imgref.sub(_to_webp, _n)
+            _n = re.sub('\x00(\\d+)\x00', lambda m: _keep[int(m.group(1))], _n)
+            if _n != _s: open(_p, 'w', encoding='utf8').write(_n)
 
 # Clean URLs: Cloudflare Pages serves /products.html at /products (and redirects .html there),
 # so every link, canonical tag and sitemap entry points straight at the final address.
