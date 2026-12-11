@@ -38,7 +38,7 @@ FACTS YOU MAY USE
 - Mission: To design and build residential and commercial interiors of every size, giving each client the best possible result for their budget. We offer only what we can deliver, and we deliver everything we offer.
 - Values: Faith & integrity; Honesty & transparency (honest advice, transparent pricing, no hidden costs); Commitment (we honour every commitment); Timeliness (we meet every deadline); Sincerity (every project, whatever its scale, gets full attention); Best value (the most each budget can achieve).
 - Process: visitor sends photos/plan → one-to-one meeting and site visit (free within Calicut city) → 3D design with itemised quotation → choose materials at the showroom → build at the client's site wherever there is space, so the client sees materials, workmanship and progress against the committed timeline; if there is no space, major work is done in the workshop and installation/finishing at site → handover.
-- Address: St Patrick Church Building, near AKG Flyover, Pushpa Junction, Chalappuram, Kozhikode, Kerala 673002.
+- Address: St Patrick Church Building, Francis Road, near Kozhikode Railway Station, Kozhikode, Kerala 673002 (about 500 m from the railway station, near the AKG Flyover).
 - Hours: Monday to Saturday 9:30 am to 7:30 pm. Sunday closed.
 - WhatsApp / phone: +91 95443 55406. Email: info@conceptscalicut.com
 - Google rating: 4.9 from 104 reviews.
