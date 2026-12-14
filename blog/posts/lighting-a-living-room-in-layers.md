@@ -1,17 +1,19 @@
 ---
-title: "How to Light a Living Room in Layers"
-card_title: "Lighting a Living Room in Layers"
+title: How to Light a Living Room in Layers
 date: 2026-12-14
-description: "Ambient, task and accent lighting explained simply: how to plan living room lights that suit the way your family actually uses the room."
-summary: "Most living rooms rely on one bright ceiling light. Here is how to plan three simple layers of light that make the room comfortable morning to night."
-category: "Lighting"
-image: "/img/living-render.jpg"
-image_position: ""
-related_service: complete-home-interiors-kozhikode
-read_time: 4
-video: ""
 draft: true
 publish_now: false
+category: Lighting
+image: /img/blog/layered-lighting-living-room.jpg
+image_position: ""
+summary: Most living rooms rely on one bright ceiling light. Here is how to plan
+  three simple layers of light that make the room comfortable morning to night.
+description: "Ambient, task and accent lighting explained simply: how to plan
+  living room lights that suit the way your family actually uses the room."
+video: ""
+related_service: complete-home-interiors-kozhikode
+card_title: Lighting a Living Room in Layers
+read_time: 4
 ---
 
 Walk into many living rooms in the evening and you will find one bright ceiling light doing all the work. The room is lit, but it feels flat: harsh in the middle, dim in the corners, and too bright for a quiet film or a late conversation.
